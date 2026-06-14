@@ -87,6 +87,4 @@ Writing markdown is easy. The hard part — and the actual skill — is writing 
 
 ---
 
-## Short Resume Summary
-
 **Skill Craftsmanship / Applied AI:** Designed an end-to-end method for building Claude Skills that auto-trigger, produce stable output, and stay maintainable long-term. Covered the full lifecycle — three-signal opportunity audit, auto-triggering descriptions, session-to-SKILL.md build process, output-stability and length diagnostics, sub-agent quality control, and a five-step maintenance loop. Merged Andrej Karpathy's four LLM-coding principles (think before coding, simplicity first, surgical changes, goal-driven execution) into skill design, and shipped a four-prompt toolkit for audit, reverse-engineering, trigger diagnosis, and iteration. Improved skill reliability, triggering, and production readiness by [N%].
