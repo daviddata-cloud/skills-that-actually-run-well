@@ -2,7 +2,7 @@
 Most public skills don't run — they never trigger, output is random, or the file rots. This is a from-zero playbook for building Claude Skills that auto-trigger, stay stable, and stay maintainable. Includes a 4-prompt toolkit and Andrej Karpathy's four LLM coding principles.
 # Skill Craftsmanship: Building Skills That Auto-Trigger, Stay Stable, and Last
 
-**Plain-English summary.** Claude Skills launched in October 2025 and quickly became a cross-platform standard — OpenAI, Microsoft, GitHub, and Cursor all read the same file format, and there are an estimated 500,000+ skills in circulation, growing daily. The problem: open almost any public skill and it doesn't run. Either the agent never auto-triggers it, the output changes every time, or the SKILL.md bloats until even the author can't read it three months later.
+**Summary.** Claude Skills launched in October 2025 and quickly became a cross-platform standard — OpenAI, Microsoft, GitHub, and Cursor all read the same file format, and there are an estimated 500,000+ skills in circulation, growing daily. The problem: open almost any public skill and it doesn't run. Either the agent never auto-triggers it, the output changes every time, or the SKILL.md bloats until even the author can't read it three months later.
 
 Writing markdown is easy. The hard part — and the actual skill — is writing one that **auto-triggers, produces stable output, and stays maintainable for the long term.** This document maps that work across four stages (inventory, build, debug, maintain) and merges in samples from the `andrej-karpathy-skills` repo, which distills Andrej Karpathy's observations on LLM coding pitfalls into four reusable principles.
 
